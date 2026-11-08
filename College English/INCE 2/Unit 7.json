@@ -396,5 +396,295 @@
             }
         ],
         "phonetic": "/dɪˈrɪʒn/"
+    },
+    {
+        "english": "hesitance",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "犹豫，迟疑，踌躇"
+            }
+        ],
+        "phonetic": "/ˈhezɪtəns/"
+    },
+    {
+        "english": "ambivalence",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "矛盾心理；矛盾情绪"
+            }
+        ],
+        "phonetic": "/æmˈbɪvələns/"
+    },
+    {
+        "english": "wired",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "与生俱来的，天生固有的"
+            }
+        ],
+        "phonetic": "/ˈwaɪəd/"
+    },
+    {
+        "english": "erect",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "直立的，竖立的"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "建立，建造；竖立"
+            }
+        ],
+        "phonetic": "/ɪˈrekt/"
+    },
+    {
+        "english": "roadblock",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "路障；障碍，阻碍"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "设置路障阻挡；阻碍"
+            }
+        ],
+        "phonetic": "/ˈrəʊdblɒk/"
+    },
+    {
+        "english": "insulate",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "使绝缘；使隔热；使隔离"
+            }
+        ],
+        "phonetic": "/ˈɪnsjuleɪt/"
+    },
+    {
+        "english": "mechanism",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "（生物体内的）机制，构造"
+            }
+        ],
+        "phonetic": "/ˈmekənɪzəm/"
+    },
+    {
+        "english": "jolt",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "使震动，使颠簸；使震惊"
+            },
+            {
+                "abbreviation": "n.",
+                "meaning": "震动，颠簸；震惊"
+            }
+        ],
+        "phonetic": "/dʒəʊlt/"
+    },
+    {
+        "english": "distress",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "痛苦，悲伤；困境，危难"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "使痛苦，使苦恼"
+            }
+        ],
+        "phonetic": "/dɪˈstres/"
+    },
+    {
+        "english": "figurative",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "比喻的，借喻的；象征的"
+            }
+        ],
+        "phonetic": "/ˈfɪɡərətɪv/"
+    },
+    {
+        "english": "trope",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "比喻；修辞手法；常见套路，母题"
+            }
+        ],
+        "phonetic": "/trəʊp/"
+    },
+    {
+        "english": "coalesce",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "合并，联合；结合"
+            }
+        ],
+        "phonetic": "/ˌkəʊəˈles/"
+    },
+    {
+        "english": "coalescence",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "合并，联合；结合"
+            }
+        ],
+        "phonetic": "/ˌkəʊəˈlesns/"
+    },
+    {
+        "english": "eradicate",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "根除，消灭；杜绝"
+            }
+        ],
+        "phonetic": "/ɪˈrædɪkeɪt/"
+    },
+    {
+        "english": "graciously",
+        "pos": [
+            {
+                "abbreviation": "adv.",
+                "meaning": "亲切地，和蔼地；优雅地；仁慈地"
+            }
+        ],
+        "phonetic": "/ˈɡreɪʃəsli/"
+    },
+    {
+        "english": "eradication",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "根除，消灭；杜绝"
+            }
+        ],
+        "phonetic": "/ɪˌrædɪˈkeɪʃn/"
+    },
+    {
+        "english": "obstruction",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "阻碍，障碍；阻塞物；妨碍"
+            }
+        ],
+        "phonetic": "/əbˈstrʌkʃn/"
+    },
+    {
+        "english": "downside",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "缺点，不利方面；下降趋势"
+            }
+        ],
+        "phonetic": "/ˈdaʊnsaɪd/"
+    },
+    {
+        "english": "precede",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "在…之前发生；先于；走在…前面"
+            }
+        ],
+        "phonetic": "/prɪˈsiːd/"
+    },
+    {
+        "english": "deserted",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "荒无人烟的；被遗弃的；空无一人的"
+            }
+        ],
+        "phonetic": "/dɪˈzɜːtɪd/"
+    },
+    {
+        "english": "for one thing",
+        "pos": [
+            {
+                "abbreviation": "phr.",
+                "meaning": "首先；一则；举例来说"
+            }
+        ],
+        "phonetic": "/fɔː(r) wʌn θɪŋ/"
+    },
+    {
+        "english": "resolute",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "坚决的，果断的；坚定的"
+            }
+        ],
+        "phonetic": "/ˈrezəluːt/"
+    },
+    {
+        "english": "forge",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "锻造；伪造；努力争取，建立"
+            },
+            {
+                "abbreviation": "n.",
+                "meaning": "铁匠铺；锻炉"
+            }
+        ],
+        "phonetic": "/fɔːdʒ/"
+    },
+    {
+        "english": "forge ahead",
+        "pos": [
+            {
+                "abbreviation": "phr.",
+                "meaning": "稳步前进；勇往直前"
+            }
+        ],
+        "phonetic": "/fɔːdʒ əˈhed/"
+    },
+    {
+        "english": "tactical",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "战术的；策略性的"
+            }
+        ],
+        "phonetic": "/ˈtæktɪkl/"
+    },
+    {
+        "english": "impeccable",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "无可挑剔的，完美的"
+            }
+        ],
+        "phonetic": "/ɪmˈpekəbl/"
+    },
+    {
+        "english": "nuisance",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "讨厌的人或事；麻烦事"
+            }
+        ],
+        "phonetic": "/ˈnjuːsns/"
     }
 ]
