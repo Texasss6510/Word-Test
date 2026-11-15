@@ -1,1 +1,332 @@
-[]
+[
+    {
+        "english": "hierarchy",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "等级制度；层级"
+            }
+        ],
+        "phonetic": "/ˈhaɪərɑːki/"
+    },
+    {
+        "english": "elaborate",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "精心制作的；复杂的；详尽的"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "详细阐述；精心制作"
+            }
+        ],
+        "phonetic": "/ɪˈlæbərət/"
+    },
+    {
+        "english": "branch out",
+        "pos": [
+            {
+                "abbreviation": "phr.",
+                "meaning": "扩展业务，开拓新领域，发展新方向"
+            }
+        ],
+        "phonetic": "/brɑːntʃ aʊt/"
+    },
+    {
+        "english": "coherent",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "连贯的；一致的；条理清楚的"
+            }
+        ],
+        "phonetic": "/kəʊˈhɪərənt/"
+    },
+    {
+        "english": "glamorous",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "迷人的；富有魅力的"
+            }
+        ],
+        "phonetic": "/ˈɡlæmərəs/"
+    },
+    {
+        "english": "plush",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "豪华的；舒适的；长毛绒的"
+            },
+            {
+                "abbreviation": "n.",
+                "meaning": "长毛绒"
+            }
+        ],
+        "phonetic": "/plʌʃ/"
+    },
+    {
+        "english": "gourmet",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "美食家；讲究饮食的人"
+            },
+            {
+                "abbreviation": "adj.",
+                "meaning": "美食的"
+            }
+        ],
+        "phonetic": "/ˈɡʊəmeɪ/"
+    },
+    {
+        "english": "photogenic",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "上镜的，适合拍照的"
+            }
+        ],
+        "phonetic": "/ˌfəʊtəˈdʒenɪk/"
+    },
+    {
+        "english": "stargaze",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "观星"
+            }
+        ],
+        "phonetic": "/ˈstɑːɡeɪz/"
+    },
+    {
+        "english": "culinary",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "烹饪的；厨房的"
+            }
+        ],
+        "phonetic": "/ˈkʌlɪnəri/"
+    },
+    {
+        "english": "wristband",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "腕带，手环"
+            }
+        ],
+        "phonetic": "/ˈrɪstbænd/"
+    },
+    {
+        "english": "fledgling",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "雏鸟；新手；初出茅庐的人"
+            },
+            {
+                "abbreviation": "adj.",
+                "meaning": "羽翼未丰的；新手的；刚起步的"
+            }
+        ],
+        "phonetic": "/ˈfledʒlɪŋ/"
+    },
+    {
+        "english": "personify",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "拟人化；体现，是（品质、观念）的化身"
+            }
+        ],
+        "phonetic": "/pəˈsɒnɪfaɪ/"
+    },
+    {
+        "english": "jade",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "玉，翡翠；玉器"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "使疲惫；使厌倦"
+            }
+        ],
+        "phonetic": "/dʒeɪd/"
+    },
+    {
+        "english": "auspicious",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "吉利的，吉祥的；有前途的"
+            }
+        ],
+        "phonetic": "/ɔːˈspɪʃəs/"
+    },
+    {
+        "english": "auspiciousness",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "吉利，吉祥，瑞兆"
+            }
+        ],
+        "phonetic": "/ɔːˈspɪʃəsnəs/"
+    },
+    {
+        "english": "swift",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "雨燕"
+            }
+        ],
+        "phonetic": "/swɪft/"
+    },
+    {
+        "english": "goldfish",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "金鱼"
+            }
+        ],
+        "phonetic": "/ˈɡəʊldfɪʃ/"
+    },
+    {
+        "english": "Czech",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "捷克人；捷克语"
+            },
+            {
+                "abbreviation": "adj.",
+                "meaning": "捷克共和国的；捷克人的；捷克语的"
+            }
+        ],
+        "phonetic": "/tʃek/"
+    },
+    {
+        "english": "dart",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "飞镖；飞奔，突进"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "猛冲，飞奔；投掷"
+            }
+        ],
+        "phonetic": "/dɑːt/"
+    },
+    {
+        "english": "commodity",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "商品，货物"
+            }
+        ],
+        "phonetic": "/kəˈmɒdəti/"
+    },
+    {
+        "english": "canoe",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "独木舟，皮划艇"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "划独木舟"
+            }
+        ],
+        "phonetic": "/kəˈnuː/"
+    },
+    {
+        "english": "campfire",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "营火，篝火"
+            }
+        ],
+        "phonetic": "/ˈkæmpfaɪə(r)/"
+    },
+    {
+        "english": "foil",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "箔，金属薄片"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "挫败，阻止"
+            }
+        ],
+        "phonetic": "/fɔɪl/"
+    },
+    {
+        "english": "psychiatry",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "精神病学"
+            }
+        ],
+        "phonetic": "/saɪˈkaɪətri/"
+    },
+    {
+        "english": "pad",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "垫子，护垫；便签本"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "填塞；加衬垫"
+            }
+        ],
+        "phonetic": "/pæd/"
+    },
+    {
+        "english": "precaution",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "预防措施；防备，谨慎"
+            }
+        ],
+        "phonetic": "/prɪˈkɔːʃn/"
+    },
+    {
+        "english": "time off",
+        "pos": [
+            {
+                "abbreviation": "phr.",
+                "meaning": "休息时间，休假"
+            }
+        ],
+        "phonetic": "/taɪm ɒf/"
+    },
+    {
+        "english": "spontaneous",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "自发的，自然的，无意识的"
+            }
+        ],
+        "phonetic": "/spɒnˈteɪniəs/"
+    }
+]
