@@ -1,1 +1,426 @@
-[]
+[
+    {
+        "english": "dazzling",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "令人眼花缭乱的，耀眼的；令人惊叹的，极其出色的"
+            }
+        ],
+        "phonetic": "/ˈdæzlɪŋ/"
+    },
+    {
+        "english": "journalistic",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "新闻业的；新闻工作者的"
+            }
+        ],
+        "phonetic": "/ˌdʒɜːnəˈlɪstɪk/"
+    },
+    {
+        "english": "ephemeral",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "短暂的；短命的"
+            }
+        ],
+        "phonetic": "/ɪˈfemərəl/"
+    },
+    {
+        "english": "novelty",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "新奇性，新颖"
+            }
+        ],
+        "phonetic": "/ˈnɒvlti/"
+    },
+    {
+        "english": "condense",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "压缩；浓缩；冷凝"
+            }
+        ],
+        "phonetic": "/kənˈdens/"
+    },
+    {
+        "english": "especial",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "特别的，特殊的"
+            }
+        ],
+        "phonetic": "/ɪˈspeʃl/"
+    },
+    {
+        "english": "merit",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "优点；价值"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "值得，应得"
+            }
+        ],
+        "phonetic": "/ˈmerɪt/"
+    },
+    {
+        "english": "reportorial",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "记者的；报道的；新闻报道式的"
+            }
+        ],
+        "phonetic": "/ˌrepəˈtɔːriəl/"
+    },
+    {
+        "english": "pertinent",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "相关的，切题的"
+            }
+        ],
+        "phonetic": "/ˈpɜːtɪnənt/"
+    },
+    {
+        "english": "first rate",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "一流的，极好的"
+            }
+        ],
+        "phonetic": "/ˌfɜːst ˈreɪt/"
+    },
+    {
+        "english": "stingy",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "吝啬的，小气的"
+            }
+        ],
+        "phonetic": "/ˈstɪndʒi/"
+    },
+    {
+        "english": "commendable",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "值得称赞的，可嘉的"
+            }
+        ],
+        "phonetic": "/kəˈmendəbl/"
+    },
+    {
+        "english": "photographic",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "摄影的，照相的"
+            }
+        ],
+        "phonetic": "/ˌfəʊtəˈɡræfɪk/"
+    },
+    {
+        "english": "intensely",
+        "pos": [
+            {
+                "abbreviation": "adv.",
+                "meaning": "强烈地；非常"
+            }
+        ],
+        "phonetic": "/ɪnˈtensli/"
+    },
+    {
+        "english": "suppress",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "镇压；抑制；隐瞒"
+            }
+        ],
+        "phonetic": "/səˈpres/"
+    },
+    {
+        "english": "commend",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "称赞，表扬；推荐，举荐"
+            }
+        ],
+        "phonetic": "/kəˈmend/"
+    },
+    {
+        "english": "commendation",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "称赞，表扬，嘉奖"
+            }
+        ],
+        "phonetic": "/ˌkɒmenˈdeɪʃn/"
+    },
+    {
+        "english": "standardized",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "标准化的"
+            }
+        ],
+        "phonetic": "/ˈstændədaɪzd/"
+    },
+    {
+        "english": "all at once",
+        "pos": [
+            {
+                "abbreviation": "phr.",
+                "meaning": "突然，一下子"
+            }
+        ],
+        "phonetic": "/ɔːl æt wʌns/"
+    },
+    {
+        "english": "be wedded to",
+        "pos": [
+            {
+                "abbreviation": "phr.",
+                "meaning": "坚持，执着于；与…紧密结合"
+            }
+        ],
+        "phonetic": "/biː ˈwedɪd tuː/"
+    },
+    {
+        "english": "blur",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "使模糊；使难以区分"
+            },
+            {
+                "abbreviation": "n.",
+                "meaning": "模糊的事物；模糊的记忆"
+            }
+        ],
+        "phonetic": "/blɜː(r)/"
+    },
+    {
+        "english": "recapture",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "重温"
+            },
+            {
+                "abbreviation": "n.",
+                "meaning": "重温"
+            }
+        ],
+        "phonetic": "/ˌriːˈkæptʃə(r)/"
+    },
+    {
+        "english": "prose",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "散文；白话文"
+            }
+        ],
+        "phonetic": "/prəʊz/"
+    },
+    {
+        "english": "suggest itself to",
+        "pos": [
+            {
+                "abbreviation": "phr.",
+                "meaning": "浮现在…脑海中，被…想到"
+            }
+        ],
+        "phonetic": "/səˈdʒest ɪtˈself tuː/"
+    },
+    {
+        "english": "noted",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "著名的，闻名的"
+            }
+        ],
+        "phonetic": "/ˈnəʊtɪd/"
+    },
+    {
+        "english": "desolate",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "荒无人烟的；孤独忧伤的"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "使荒芜；使孤独凄凉"
+            }
+        ],
+        "phonetic": "/ˈdesələt/"
+    },
+    {
+        "english": "plunder",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "掠夺，抢劫"
+            },
+            {
+                "abbreviation": "n.",
+                "meaning": "掠夺；战利品，赃物"
+            }
+        ],
+        "phonetic": "/ˈplʌndə(r)/"
+    },
+    {
+        "english": "screw up courage",
+        "pos": [
+            {
+                "abbreviation": "phr.",
+                "meaning": "鼓起勇气"
+            }
+        ],
+        "phonetic": "/skruː ʌp ˈkʌrɪdʒ/"
+    },
+    {
+        "english": "outset",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "开始，开端"
+            }
+        ],
+        "phonetic": "/ˈaʊtset/"
+    },
+    {
+        "english": "composure",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "镇静，沉着，镇定"
+            }
+        ],
+        "phonetic": "/kəmˈpəʊʒə(r)/"
+    },
+    {
+        "english": "liable",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "有责任的，有义务的；容易…的、可能…的"
+            }
+        ],
+        "phonetic": "/ˈlaɪəbl/"
+    },
+    {
+        "english": "compromising",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "有损声誉的；不宜泄露的"
+            }
+        ],
+        "phonetic": "/ˈkɒmprəmaɪzɪŋ/"
+    },
+    {
+        "english": "semantic",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "语义的；语义学的"
+            }
+        ],
+        "phonetic": "/sɪˈmæntɪk/"
+    },
+    {
+        "english": "pitfall",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "隐患；陷阱；易犯的错误"
+            }
+        ],
+        "phonetic": "/ˈpɪtfɔːl/"
+    },
+    {
+        "english": "whereby",
+        "pos": [
+            {
+                "abbreviation": "adv.",
+                "meaning": "凭借/通过/根据…"
+            }
+        ],
+        "phonetic": "/weəˈbaɪ/"
+    },
+    {
+        "english": "poles apart",
+        "pos": [
+            {
+                "abbreviation": "phr.",
+                "meaning": "截然相反，天差地别"
+            }
+        ],
+        "phonetic": "/pəʊlz əˈpɑːt/"
+    },
+    {
+        "english": "bondage",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "奴役；束缚；囚禁"
+            }
+        ],
+        "phonetic": "/ˈbɒndɪdʒ/"
+    },
+    {
+        "english": "trifle",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "小事，琐事；乳脂松糕"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "轻视，小看；浪费，虚度"
+            }
+        ],
+        "phonetic": "/ˈtraɪfl/"
+    },
+    {
+        "english": "omit",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "省略，遗漏"
+            }
+        ],
+        "phonetic": "/əˈmɪt/"
+    },
+    {
+        "english": "adherence",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "坚持，遵守"
+            }
+        ],
+        "phonetic": "/ədˈhɪərəns/"
+    }
+]
