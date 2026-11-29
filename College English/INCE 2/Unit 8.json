@@ -422,5 +422,629 @@
             }
         ],
         "phonetic": "/ədˈhɪərəns/"
+    },
+    {
+        "english": "celebrated",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "著名的，有名望的"
+            }
+        ],
+        "phonetic": "/ˈselɪbreɪtɪd/"
+    },
+    {
+        "english": "squeak",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "发出尖细的叫声，吱吱作响"
+            },
+            {
+                "abbreviation": "n.",
+                "meaning": "吱吱声，尖叫声"
+            }
+        ],
+        "phonetic": "/skwiːk/"
+    },
+    {
+        "english": "squeaky",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "吱吱作响的"
+            }
+        ],
+        "phonetic": "/ˈskwiːki/"
+    },
+    {
+        "english": "hinge",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "铰链，合页"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "给…装铰链；依…而定，取决于（~ on）"
+            }
+        ],
+        "phonetic": "/hɪndʒ/"
+    },
+    {
+        "english": "detach",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "分开，拆下；使脱离；派遣"
+            }
+        ],
+        "phonetic": "/dɪˈtætʃ/"
+    },
+    {
+        "english": "doorknob",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "门把手，球形门柄"
+            }
+        ],
+        "phonetic": "/ˈdɔːnɒb/"
+    },
+    {
+        "english": "breach",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "违反，违背；破裂，裂口"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "违反；突破，冲破"
+            }
+        ],
+        "phonetic": "/briːtʃ/"
+    },
+    {
+        "english": "know better than to do sth.",
+        "pos": [
+            {
+                "abbreviation": "phr.",
+                "meaning": "明白不该做某事，懂得不去做某事"
+            }
+        ],
+        "phonetic": "/nəʊ ˈbetə ðən tuː duː/"
+    },
+    {
+        "english": "horn",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "角；号角；喇叭，警报器"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "（喇叭）鸣响；（动物）用角顶"
+            }
+        ],
+        "phonetic": "/hɔːn/"
+    },
+    {
+        "english": "stroll",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "散步，闲逛，溜达"
+            },
+            {
+                "abbreviation": "n.",
+                "meaning": "散步，闲逛"
+            }
+        ],
+        "phonetic": "/strəʊl/"
+    },
+    {
+        "english": "feed into",
+        "pos": [
+            {
+                "abbreviation": "phr.",
+                "meaning": "流入，汇入；助长，对…起推波助澜的作用"
+            }
+        ],
+        "phonetic": "/fiːd ˈɪntuː/"
+    },
+    {
+        "english": "make do with",
+        "pos": [
+            {
+                "abbreviation": "phr.",
+                "meaning": "凑合着用，将就着用"
+            }
+        ],
+        "phonetic": "/meɪk duː wɪð/"
+    },
+    {
+        "english": "jaunt",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "短途旅行，远足，游玩"
+            }
+        ],
+        "phonetic": "/dʒɔːnt/"
+    },
+    {
+        "english": "lengthy",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "冗长的，过于详细的；漫长的"
+            }
+        ],
+        "phonetic": "/ˈleŋθi/"
+    },
+    {
+        "english": "working class",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "工人阶级，劳动阶级"
+            },
+            {
+                "abbreviation": "adj.",
+                "meaning": "工人阶级的"
+            }
+        ],
+        "phonetic": "/ˌwɜːkɪŋ ˈklɑːs/"
+    },
+    {
+        "english": "jot",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "匆匆记下，草草写下"
+            },
+            {
+                "abbreviation": "n.",
+                "meaning": "少量，稍许，丝毫"
+            }
+        ],
+        "phonetic": "/dʒɒt/"
+    },
+    {
+        "english": "jot down",
+        "pos": [
+            {
+                "abbreviation": "phr.",
+                "meaning": "匆匆记下，草草记录"
+            }
+        ],
+        "phonetic": "/dʒɒt daʊn/"
+    },
+    {
+        "english": "notion",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "概念，观念；想法，念头"
+            }
+        ],
+        "phonetic": "/ˈnəʊʃn/"
+    },
+    {
+        "english": "it's rumored that",
+        "pos": [
+            {
+                "abbreviation": "phr.",
+                "meaning": "据传，有传闻说"
+            }
+        ],
+        "phonetic": "/ɪts ˈruːməd ðæt/"
+    },
+    {
+        "english": "kid oneself",
+        "pos": [
+            {
+                "abbreviation": "phr.",
+                "meaning": "自欺欺人，哄骗自己"
+            }
+        ],
+        "phonetic": "/kɪd wʌnˈself/"
+    },
+    {
+        "english": "graph",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "图表，曲线图，坐标图"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "用图表表示"
+            }
+        ],
+        "phonetic": "/ɡrɑːf/"
+    },
+    {
+        "english": "plot",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "图表；情节；阴谋，密谋；小块土地"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "绘制（图表）；密谋，策划；标绘，标出"
+            }
+        ],
+        "phonetic": "/plɒt/"
+    },
+    {
+        "english": "humbling",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "使人谦卑的，令人自愧不如的"
+            }
+        ],
+        "phonetic": "/ˈhʌmblɪŋ/"
+    },
+    {
+        "english": "busywork",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "无谓的忙碌，为打发时间而做的工作"
+            }
+        ],
+        "phonetic": "/ˈbɪziwɜːk/"
+    },
+    {
+        "english": "drain",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "排干，使流走；耗尽，使精疲力竭"
+            },
+            {
+                "abbreviation": "n.",
+                "meaning": "排水管，下水道；消耗，负担"
+            }
+        ],
+        "phonetic": "/dreɪn/"
+    },
+    {
+        "english": "flurry",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "一阵（风、雪等）；一阵忙乱，一阵骚动"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "使慌乱，使紧张"
+            }
+        ],
+        "phonetic": "/ˈflʌri/"
+    },
+    {
+        "english": "a flurry of",
+        "pos": [
+            {
+                "abbreviation": "phr.",
+                "meaning": "一阵…，一连串…（活动、言语等）"
+            }
+        ],
+        "phonetic": "/ə ˈflʌri ɒv/"
+    },
+    {
+        "english": "knock off",
+        "pos": [
+            {
+                "abbreviation": "phr.",
+                "meaning": "下班，收工"
+            }
+        ],
+        "phonetic": "/nɒk ɒf/"
+    },
+    {
+        "english": "all the same",
+        "pos": [
+            {
+                "abbreviation": "phr.",
+                "meaning": "仍然，依然；无所谓，都一样"
+            }
+        ],
+        "phonetic": "/ɔːl ðə seɪm/"
+    },
+    {
+        "english": "recount",
+        "pos": [
+            {
+                "abbreviation": "v.",
+                "meaning": "讲述，叙述，描述"
+            }
+        ],
+        "phonetic": "/rɪˈkaʊnt/"
+    },
+    {
+        "english": "dutifully",
+        "pos": [
+            {
+                "abbreviation": "adv.",
+                "meaning": "尽职地，尽责地"
+            }
+        ],
+        "phonetic": "/ˈdjuːtɪfəli/"
+    },
+    {
+        "english": "uncluttered",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "整洁的，不凌乱的；简洁的"
+            }
+        ],
+        "phonetic": "/ˌʌnˈklʌtəd/"
+    },
+    {
+        "english": "at-home",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "像在家里一样的，舒适自在的；非正式的"
+            },
+            {
+                "abbreviation": "n.",
+                "meaning": "家庭招待会"
+            }
+        ],
+        "phonetic": "/ət ˈhəʊm/"
+    },
+    {
+        "english": "critique",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "评论（文章），批评"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "评论，评判，批评"
+            }
+        ],
+        "phonetic": "/krɪˈtiːk/"
+    },
+    {
+        "english": "biting",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "尖锐的，辛辣的，刻薄的；刺骨的，严寒的"
+            }
+        ],
+        "phonetic": "/ˈbaɪtɪŋ/"
+    },
+    {
+        "english": "popular",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "普通的，民众的，大众的"
+            }
+        ],
+        "phonetic": "/ˈpɒpjələ(r)/"
+    },
+    {
+        "english": "exponent",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "倡导者，拥护者；代表者，典型人物"
+            }
+        ],
+        "phonetic": "/ɪkˈspəʊnənt/"
+    },
+    {
+        "english": "radical",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "激进的，极端的；根本的，彻底的"
+            },
+            {
+                "abbreviation": "n.",
+                "meaning": "激进分子"
+            }
+        ],
+        "phonetic": "/ˈrædɪkl/"
+    },
+    {
+        "english": "playwright",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "剧作家"
+            }
+        ],
+        "phonetic": "/ˈpleɪraɪt/"
+    },
+    {
+        "english": "essayist",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "散文家"
+            }
+        ],
+        "phonetic": "/ˈeseɪɪst/"
+    },
+    {
+        "english": "prolific",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "多产的，作品丰富的；富有创造力的"
+            }
+        ],
+        "phonetic": "/prəˈlɪfɪk/"
+    },
+    {
+        "english": "concerto",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "协奏曲"
+            }
+        ],
+        "phonetic": "/kənˈtʃɜːtəʊ/"
+    },
+    {
+        "english": "psychiatrist",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "精神病医生，精神科医师"
+            }
+        ],
+        "phonetic": "/saɪˈkaɪətrɪst/"
+    },
+    {
+        "english": "introvert",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "内向的人，性格内向者"
+            },
+            {
+                "abbreviation": "adj.",
+                "meaning": "内向的"
+            }
+        ],
+        "phonetic": "/ˈɪntrəvɜːt/"
+    },
+    {
+        "english": "extrovert",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "外向的人，性格外向者"
+            },
+            {
+                "abbreviation": "adj.",
+                "meaning": "外向的"
+            }
+        ],
+        "phonetic": "/ˈekstrəvɜːt/"
+    },
+    {
+        "english": "psychic",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "心灵的，精神的；通灵的，有特异功能的"
+            },
+            {
+                "abbreviation": "n.",
+                "meaning": "通灵者，有特异功能的人"
+            }
+        ],
+        "phonetic": "/ˈsaɪkɪk/"
+    },
+    {
+        "english": "avant-garde",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "先锋派的，前卫的"
+            },
+            {
+                "abbreviation": "n.",
+                "meaning": "先锋派，前卫艺术"
+            }
+        ],
+        "phonetic": "/ˌævɒ̃ˈɡɑːd/"
+    },
+    {
+        "english": "preeminent",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "卓越的，杰出的，超群的"
+            }
+        ],
+        "phonetic": "/priːˈemɪnənt/"
+    },
+    {
+        "english": "feminine",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "女性的，妇女的；女子气的，阴柔的"
+            },
+            {
+                "abbreviation": "n.",
+                "meaning": "女性（词）"
+            }
+        ],
+        "phonetic": "/ˈfemənɪn/"
+    },
+    {
+        "english": "autobiography",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "自传"
+            }
+        ],
+        "phonetic": "/ˌɔːtəbaɪˈɒɡrəfi/"
+    },
+    {
+        "english": "treatise",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "（专题）论文，专著"
+            }
+        ],
+        "phonetic": "/ˈtriːtɪs/"
+    },
+    {
+        "english": "expatriate",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "侨居国外者，外派人员"
+            },
+            {
+                "abbreviation": "adj.",
+                "meaning": "侨居国外的"
+            },
+            {
+                "abbreviation": "v.",
+                "meaning": "使移居国外；放弃国籍"
+            }
+        ],
+        "phonetic": "/eksˈpætriət/"
+    },
+    {
+        "english": "printmaker",
+        "pos": [
+            {
+                "abbreviation": "n.",
+                "meaning": "版画家，版画制作者"
+            }
+        ],
+        "phonetic": "/ˈprɪntmeɪkə(r)/"
+    },
+    {
+        "english": "veritable",
+        "pos": [
+            {
+                "abbreviation": "adj.",
+                "meaning": "名副其实的，十足的，不折不扣的"
+            }
+        ],
+        "phonetic": "/ˈverɪtəbl/"
     }
 ]
